@@ -5,8 +5,9 @@ import type { BlogPost } from "../blog";
 import type { SeoData } from "../seo";
 import type { TextOverrides } from "../texts";
 
-const REPO = `https://api.github.com/repos/${process.env.MCP_GITHUB_REPO || "djitugo/great-bali-villas"}`;
-const REF = process.env.MCP_GITHUB_REF || "heads/main";
+const REPO_NAME = process.env.MCP_GITHUB_REPO || "djitugo/great-bali-villas";
+const BRANCH = process.env.MCP_GITHUB_BRANCH || "main";
+const API = "https://api.github.com";
 const MARK = "Via: Claude MCP";
 const MAX_CHANGES_PER_HOUR = 30;
 
@@ -29,10 +30,11 @@ const FILES: Record<Name, string> = {
 };
 const NAMES = Object.keys(FILES) as Name[];
 
+/** Paths are relative to the repo, except /graphql. */
 async function gh(path: string, init: { method?: string; body?: unknown; raw?: boolean } = {}) {
   const token = process.env.MCP_GITHUB_TOKEN;
   if (!token) throw new UserError("The server is not connected to GitHub yet (MCP_GITHUB_TOKEN is missing).");
-  const res = await fetch(REPO + path, {
+  const res = await fetch(path === "/graphql" ? API + path : `${API}/repos/${REPO_NAME}${path}`, {
     method: init.method || "GET",
     headers: {
       Authorization: `Bearer ${token}`,
@@ -55,7 +57,15 @@ async function ghJson<T>(path: string, init?: { method?: string; body?: unknown 
 
 type Commit = { sha: string; parents: { sha: string }[]; commit: { message: string; author: { date: string } } };
 
-const head = async () => (await ghJson<{ object: { sha: string } }>(`/git/ref/${REF}`)).object.sha;
+// Right after a commit GitHub can briefly still answer with the previous one. Remember
+// what this instance just replaced, so a read after a write never shows old content.
+const replaced = new Map<string, { by: string; at: number }>();
+
+async function head(): Promise<string> {
+  let { sha } = (await ghJson<{ object: { sha: string } }>(`/git/ref/heads/${BRANCH}`)).object;
+  for (let r = replaced.get(sha); r && Date.now() - r.at < 60_000; r = replaced.get(sha)) sha = r.by;
+  return sha;
+}
 
 async function readRaw(name: Name, sha: string): Promise<string> {
   const res = await gh(`/contents/${FILES[name]}?ref=${sha}`, { raw: true });
@@ -77,7 +87,7 @@ export async function assertLocalImages(paths: (string | undefined)[]) {
   const local = [...new Set(paths.filter((p): p is string => !!p?.startsWith("/")))];
   await Promise.all(
     local.map(async (p) => {
-      const res = await gh(`/contents/public${encodeURI(p)}?ref=${encodeURIComponent(`refs/${REF}`)}`);
+      const res = await gh(`/contents/public${encodeURI(p)}?ref=${encodeURIComponent(BRANCH)}`);
       if (res.status === 404) throw new UserError(`Image not found on the site: ${p}`);
     })
   );
@@ -87,9 +97,14 @@ const recentCommits = (sha: string, query: string) => ghJson<Commit[]>(`/commits
 const summaryOf = (c: Commit) => c.commit.message.split("\n")[0];
 const authorOf = (c: Commit) => c.commit.message.match(/Via: Claude MCP \((.+)\)/)?.[1] ?? null;
 
+const COMMIT = `mutation ($input: CreateCommitOnBranchInput!) {
+  createCommitOnBranch(input: $input) { commit { oid } }
+}`;
+
 /**
- * Apply `change` to the live content and commit it. If someone else committed in the
- * meantime, re-read and re-apply, so nobody's edit is overwritten.
+ * Apply `change` to the live content and commit it. GitHub only accepts the commit if
+ * the branch is still at the version we read (expectedHeadOid); otherwise re-read and
+ * re-apply, so two people saving at once never overwrite each other.
  */
 export async function commitChange(
   who: string,
@@ -97,13 +112,13 @@ export async function commitChange(
   change: (c: Content) => void,
   binaries: { path: string; data: Buffer }[] = []
 ): Promise<{ id: string }> {
-  for (let attempt = 0; attempt < 4; attempt++) {
+  for (let attempt = 0; attempt < 6; attempt++) {
+    if (attempt) await new Promise((r) => setTimeout(r, attempt * 300 + Math.random() * 500));
     const sha = await head();
     const since = new Date(Date.now() - 3600_000).toISOString();
-    const [{ content, raw }, recent, base] = await Promise.all([
+    const [{ content, raw }, recent] = await Promise.all([
       readAt(sha),
       recentCommits(sha, `since=${since}&per_page=100`),
-      ghJson<{ tree: { sha: string } }>(`/git/commits/${sha}`),
     ]);
     if (recent.filter((c) => authorOf(c)).length >= MAX_CHANGES_PER_HOUR)
       throw new UserError(
@@ -112,38 +127,42 @@ export async function commitChange(
 
     change(content);
 
-    const files = NAMES.map((n) => ({
+    const additions = NAMES.map((n) => ({
       path: FILES[n],
-      content: JSON.stringify(content[n], null, 2) + (raw[n].endsWith("\n") ? "\n" : ""),
       before: raw[n],
-    })).filter((f) => f.content !== f.before);
-    if (!files.length && !binaries.length) throw new UserError("Nothing to change: the site already has these values.");
+      after: JSON.stringify(content[n], null, 2) + (raw[n].endsWith("\n") ? "\n" : ""),
+    }))
+      .filter((f) => f.after !== f.before)
+      .map((f) => ({ path: f.path, contents: Buffer.from(f.after).toString("base64") }))
+      .concat(binaries.map((b) => ({ path: b.path, contents: b.data.toString("base64") })));
+    if (!additions.length) throw new UserError("Nothing to change: the site already has these values.");
 
-    const entry = (path: string, rest: object) => ({ path, mode: "100644", type: "blob", ...rest });
-    const blobs = await Promise.all(
-      binaries.map(async (b) => {
-        const { sha } = await ghJson<{ sha: string }>("/git/blobs", {
-          method: "POST",
-          body: { content: b.data.toString("base64"), encoding: "base64" },
-        });
-        return entry(b.path, { sha });
-      })
-    );
-    const tree = await ghJson<{ sha: string }>("/git/trees", {
-      method: "POST",
-      body: { base_tree: base.tree.sha, tree: [...files.map((f) => entry(f.path, { content: f.content })), ...blobs] },
-    });
-    const commit = await ghJson<{ sha: string }>("/git/commits", {
+    const { data, errors } = await ghJson<{
+      data?: { createCommitOnBranch: { commit: { oid: string } } | null };
+      errors?: { type?: string; message: string }[];
+    }>("/graphql", {
       method: "POST",
       body: {
-        message: `${summary.replace(/\s+/g, " ").slice(0, 120)}\n\n${MARK} (${who})`,
-        tree: tree.sha,
-        parents: [sha],
+        query: COMMIT,
+        variables: {
+          input: {
+            branch: { repositoryNameWithOwner: REPO_NAME, branchName: BRANCH },
+            expectedHeadOid: sha,
+            message: { headline: summary.replace(/\s+/g, " ").slice(0, 120), body: `${MARK} (${who})` },
+            fileChanges: { additions },
+          },
+        },
       },
     });
-    const res = await gh(`/git/refs/${REF}`, { method: "PATCH", body: { sha: commit.sha, force: false } });
-    if (res.ok) return { id: commit.sha.slice(0, 10) };
-    if (res.status !== 422 && res.status !== 409) throw new Error(`GitHub ${res.status} updating ${REF}`);
+    const oid = data?.createCommitOnBranch?.commit.oid;
+    if (oid) {
+      replaced.set(sha, { by: oid, at: Date.now() });
+      return { id: oid.slice(0, 10) };
+    }
+    // Someone committed in between. GitHub reports this as STALE_DATA or, when both land
+    // at the same moment, as FORBIDDEN with "is at <sha> but expected <sha>".
+    const moved = errors?.some((e) => e.type === "STALE_DATA" || /but expected [0-9a-f]{40}/.test(e.message));
+    if (!moved) throw new Error(`GitHub commit failed: ${JSON.stringify(errors)}`);
   }
   throw new UserError("Someone else is editing right now. Try again in a minute.");
 }

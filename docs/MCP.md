@@ -49,4 +49,4 @@ Environment variable di Vercel (Production, tipe Sensitive), berlaku setelah red
 - **Menambah orang:** jalankan script itu lagi, tambahkan barisnya ke `MCP_KEYS`, lalu redeploy.
 - **Mencabut akses:** hapus baris orang itu dari `MCP_KEYS`, lalu redeploy.
 - **Batas:** 30 perubahan per jam, karena tiap perubahan membangun ulang situs.
-- `MCP_GITHUB_REF` (opsional) mengarahkan ke ref lain untuk pengujian, defaultnya `heads/main`.
+- `MCP_GITHUB_BRANCH` (opsional) mengarahkan ke branch lain untuk pengujian, defaultnya `main`.
