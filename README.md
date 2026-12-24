@@ -56,3 +56,7 @@ npm install
 npm run dev      # http://localhost:3000
 npm run build    # production build (prerenders ~896 pages)
 ```
+
+## Managing content with Claude
+
+Villas, articles, texts and SEO can be edited through the MCP server at `/api/mcp`. See [docs/MCP.md](docs/MCP.md).
