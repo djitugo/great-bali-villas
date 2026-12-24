@@ -1,8 +1,26 @@
 {
   "en": {
-    "vm.title1": "Villa management in Bali: own a villa, "
+    "vm.title1": "Villa management in Bali: own a villa, ",
+    "vm.eyebrow": "Villa management company in Bali",
+    "vm.sub": "Great Bali Villas is a villa management company in Bali, looking after villas and their owners since 2014. Choose full management or marketing only, and we take care of bookings, guests, upkeep and monthly owner reports.",
+    "vm.w1": "More than a decade of villa management across Bali and Lombok",
+    "vm.w2": "Revenue-focused pricing and OTA marketing on every major booking channel",
+    "vm.w3": "Clear fees: 20% of gross revenue for full management, 10% for marketing only",
+    "vm.stepsTitle": "Four easy steps to join our Bali villa management",
+    "vm.st1d": "Send us your villa details, whether it is in Canggu, Seminyak, Uluwatu, Jimbaran, Ubud or elsewhere in Bali, and we schedule a property inspection.",
+    "vm.st2d": "We prepare a market report and a villa management proposal tailored to your property.",
+    "vm.formSub": "Share your property details and our villa management team in Bali will get back to you with a free consultation."
   },
   "id": {
-    "vm.title1": "Manajemen villa di Bali: punya vila? "
+    "vm.title1": "Manajemen villa di Bali: punya vila? ",
+    "vm.eyebrow": "Perusahaan manajemen villa di Bali",
+    "vm.sub": "Great Bali Villas adalah perusahaan manajemen villa di Bali yang mengelola vila dan melayani pemiliknya sejak 2014. Pilih manajemen penuh atau pemasaran saja, lalu kami urus pemesanan, tamu, perawatan, dan laporan bulanan untuk pemilik.",
+    "vm.w1": "Lebih dari satu dekade manajemen villa di Bali dan Lombok",
+    "vm.w2": "Strategi harga yang fokus pada pendapatan dan pemasaran OTA di semua kanal booking utama",
+    "vm.w3": "Biaya jelas: 20% dari pendapatan kotor untuk manajemen penuh, 10% untuk pemasaran saja",
+    "vm.stepsTitle": "Empat langkah mudah bergabung dengan manajemen villa kami di Bali",
+    "vm.st1d": "Kirimkan detail vila Anda, baik di Canggu, Seminyak, Uluwatu, Jimbaran, Ubud, maupun daerah lain di Bali, dan kami akan menjadwalkan inspeksi properti.",
+    "vm.st2d": "Kami menyiapkan laporan pasar dan proposal manajemen villa yang disesuaikan untuk properti Anda.",
+    "vm.formSub": "Kirimkan detail properti Anda dan tim manajemen villa kami di Bali akan menghubungi Anda untuk konsultasi gratis."
   }
 }
