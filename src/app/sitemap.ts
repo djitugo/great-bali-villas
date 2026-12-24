@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { getAllSlugs } from "@/lib/properties";
 import { getPostSlugs } from "@/lib/blog";
+import { BASE_URL as BASE, SEO } from "@/lib/seo";
 
-const BASE = "https://greatbalivillas.com";
+const hidden = (path: string) => SEO.pages[path]?.noindex;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = ["", "/properties", "/longterm-villa", "/villa-management", "/about", "/blog", "/contact"].map((p) => ({
@@ -23,5 +24,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  return [...staticRoutes, ...villas, ...posts];
+  return [...staticRoutes, ...villas, ...posts].filter((r) => !hidden(r.url.slice(BASE.length) || "/"));
 }

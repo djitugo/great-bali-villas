@@ -2,7 +2,7 @@ import raw from "@/data/properties.json";
 import type { Property, Facets, PropertyQuery } from "./types";
 import { RATE_KINDS, rateOf } from "./rates";
 
-const ALL = (raw as Property[]).filter((p) => p.images && p.images.length > 0);
+const ALL = (raw as Property[]).filter((p) => !p.hidden && p.images && p.images.length > 0);
 
 // Deterministic "featured" ordering: villas with most images + a price, stable by slug.
 const score = (p: Property) =>

@@ -1,14 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getAllPosts, formatDate } from "@/lib/blog";
 import { Reveal } from "@/components/Reveal";
 import { T } from "@/lib/i18n";
 
-export const metadata: Metadata = {
-  title: "Journal",
-  description: "Bali travel guides, local gems, beaches, beach clubs, cafes and where to stay, from the Great Bali Villas team.",
-};
+export const metadata = pageMetadata("/blog");
 
 export default function BlogPage() {
   const posts = getAllPosts();

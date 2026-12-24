@@ -6,6 +6,9 @@ import { getPostBySlug, getPostSlugs, getAllPosts, formatDate } from "@/lib/blog
 import { Reveal } from "@/components/Reveal";
 import { SITE } from "@/lib/site";
 import { T } from "@/lib/i18n";
+import { BASE_URL, postSeoDefaults, resolveSeo, toMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { Block } from "@/components/RichText";
 
 export function generateStaticParams() {
   return getPostSlugs().map((slug) => ({ slug }));
@@ -15,11 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) return { title: "Article not found" };
-  return {
-    title: post.title,
-    description: post.excerpt,
-    openGraph: { title: post.title, images: post.cover ? [post.cover] : [] },
-  };
+  const path = `/blog/${slug}`;
+  return toMetadata(path, resolveSeo(path, postSeoDefaults(post)));
 }
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -30,6 +30,17 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
 
   return (
     <article>
+      <JsonLd
+        data={{
+          "@type": "BlogPosting",
+          headline: post.title,
+          description: post.excerpt,
+          datePublished: post.date,
+          image: new URL(post.cover, BASE_URL).href,
+          mainEntityOfPage: `${BASE_URL}/blog/${post.slug}`,
+          author: { "@type": "Organization", name: SITE.name, url: BASE_URL },
+        }}
+      />
       <div className="container-x pt-28 lg:pt-36">
         <Reveal>
           <Link href="/blog" className="text-sm text-muted underline-offset-4 hover:text-ink hover:underline">
@@ -50,7 +61,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       <div className="container-x py-14 lg:py-20">
         <div className="mx-auto max-w-2xl space-y-5 text-lg leading-relaxed text-ink-soft">
           {post.body.map((para, i) => (
-            <p key={i}>{para}</p>
+            <Block key={i} text={para} />
           ))}
         </div>
 

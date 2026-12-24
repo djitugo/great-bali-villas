@@ -29,6 +29,8 @@ export interface Property {
   cover?: string;
   images: string[];
   rates?: Rates;
+  /** Taken off the site (page, lists, sitemap) without losing its data. */
+  hidden?: boolean;
 }
 
 export interface Facets {

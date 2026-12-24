@@ -3,6 +3,7 @@ import Image from "next/image";
 import { getFeatured, getAllProperties, getAreas } from "@/lib/properties";
 import { PropertyCard } from "@/components/PropertyCard";
 import { Reveal } from "@/components/Reveal";
+import { pageMetadata } from "@/lib/seo";
 import { SITE, HERO_AREAS, HERO_IMAGES, DEST_IMAGES } from "@/lib/site";
 import { HeroSlideshow } from "@/components/HeroSlideshow";
 import { T } from "@/lib/i18n";
@@ -16,6 +17,8 @@ import {
   ListIcon,
 } from "@/components/icons";
 import type { Property } from "@/lib/types";
+
+export const metadata = pageMetadata("/");
 
 function coverFor(predicate: (p: Property) => boolean) {
   const all = getAllProperties();

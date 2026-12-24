@@ -1,14 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Reveal } from "@/components/Reveal";
 import { ContactForm } from "@/components/ContactForm";
 import { SITE } from "@/lib/site";
 import { T } from "@/lib/i18n";
 import { WhatsappIcon, PhoneIcon, MailIcon, PinIcon } from "@/components/icons";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description: "Get in touch with the Great Bali Villas team via WhatsApp, phone or email. We reply within hours.",
-};
+export const metadata = pageMetadata("/contact");
 
 const CONTACTS = [
   { icon: WhatsappIcon, k: "footer.wa" as const, value: SITE.whatsapp, href: SITE.whatsappHref },

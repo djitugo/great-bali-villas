@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { queryProperties } from "@/lib/properties";
 import { PropertyCard } from "@/components/PropertyCard";
 import { Reveal } from "@/components/Reveal";
@@ -7,11 +7,7 @@ import { coordFor } from "@/lib/geo";
 import { SITE } from "@/lib/site";
 import { T } from "@/lib/i18n";
 
-export const metadata: Metadata = {
-  title: "Long-term Villas",
-  description:
-    "Villas for monthly and long-stay rentals across Bali. Tell us your dates and budget, and we'll match you with the right home.",
-};
+export const metadata = pageMetadata("/longterm-villa");
 
 export default function LongtermPage() {
   const { items } = queryProperties({ kind: "longterm", perPage: 100 });

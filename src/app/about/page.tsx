@@ -1,17 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getFeatured } from "@/lib/properties";
 import { Reveal } from "@/components/Reveal";
 import { SITE } from "@/lib/site";
 import { T } from "@/lib/i18n";
 import { ArrowIcon, KeyIcon, BellIcon, ShieldIcon, ChatIcon } from "@/components/icons";
 
-export const metadata: Metadata = {
-  title: "About",
-  description:
-    "Great Bali Villas is a boutique villa rental and management company based in Bali since 2014, with a local team and hotel-grade service.",
-};
+export const metadata = pageMetadata("/about");
 
 const VALUES = [
   { icon: KeyIcon, t: "about.v1t", d: "about.v1d" },

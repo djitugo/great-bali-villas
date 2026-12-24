@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getPropertyBySlug } from "@/lib/properties";
 import { Reveal } from "@/components/Reveal";
 import { SITE } from "@/lib/site";
@@ -10,11 +10,7 @@ import { VmAbout, VmExpertise, VmWhy, VmTeam, VmSolutions, VmCta } from "@/compo
 import { VmPackages } from "@/components/VmPackages";
 import { VmOwnerForm } from "@/components/VmOwnerForm";
 
-export const metadata: Metadata = {
-  title: "Villa Management",
-  description:
-    "Full-service villa management and marketing in Bali since 2014: operations, OTA marketing, guest care, property care and transparent owner reporting.",
-};
+export const metadata = pageMetadata("/villa-management");
 
 const STEPS = [
   { t: "vm.st1t", d: "vm.st1d" },

@@ -26,6 +26,8 @@ import { T } from "@/lib/i18n";
 import { Map } from "@/components/Map";
 import { coordFor } from "@/lib/geo";
 import { RATE_KINDS, rateOf } from "@/lib/rates";
+import { BASE_URL, resolveSeo, toMetadata, villaSeoDefaults } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 
 const RATE_LABEL = { daily: "filters.rateDaily", monthly: "filters.rateMonthly", yearly: "filters.rateYearly" } as const;
 
@@ -37,11 +39,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = getPropertyBySlug(slug);
   if (!p) return { title: "Villa not found" };
-  return {
-    title: p.name,
-    description: p.description?.slice(0, 155) || `${p.type} in ${p.area}, Bali.`,
-    openGraph: { images: p.images[0] ? [p.images[0]] : [], title: p.name },
-  };
+  const path = `/properties/${slug}`;
+  return toMetadata(path, resolveSeo(path, villaSeoDefaults(p)));
 }
 
 export default async function PropertyPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -84,6 +83,15 @@ export default async function PropertyPage({ params }: { params: Promise<{ slug:
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Villas", item: `${BASE_URL}/properties` },
+            { "@type": "ListItem", position: 2, name: p.name, item: `${BASE_URL}/properties/${p.slug}` },
+          ],
+        }}
+      />
       <div className="container-x pt-28 lg:pt-36">
         {/* breadcrumb + title */}
         <Reveal>

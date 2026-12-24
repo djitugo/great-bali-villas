@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SITE, HERO_IMAGES } from "@/lib/site";
 import {
   WhatsappIcon,
@@ -11,10 +11,7 @@ import {
   ArrowUpRight,
 } from "@/components/icons";
 
-export const metadata: Metadata = {
-  title: "Links",
-  description: "Connect with Great Bali Villas on WhatsApp, Instagram, Facebook, TikTok, LinkedIn and our website.",
-};
+export const metadata = pageMetadata("/greatbalivillas");
 
 const LINKS = [
   { label: "WhatsApp", sub: SITE.whatsapp, href: SITE.whatsappHref, Icon: WhatsappIcon },

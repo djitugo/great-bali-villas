@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { queryProperties, getFacets } from "@/lib/properties";
 import { PropertyCard } from "@/components/PropertyCard";
 import { Filters } from "@/components/Filters";
@@ -10,10 +10,7 @@ import { T } from "@/lib/i18n";
 import type { PropertyQuery, RateKind } from "@/lib/types";
 import { RATE_KINDS } from "@/lib/rates";
 
-export const metadata: Metadata = {
-  title: "All Villas",
-  description: "Browse handpicked private villas across Bali. Filter by destination, bedrooms and price.",
-};
+export const metadata = pageMetadata("/properties");
 
 type SP = Promise<{ [key: string]: string | string[] | undefined }>;
 
