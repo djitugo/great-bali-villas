@@ -4,6 +4,311 @@
     "bingVerification": "",
     "googleAnalyticsId": ""
   },
-  "pages": {},
+  "pages": {
+    "/properties/duality-villas": {
+      "title": "Duality Twin Retreat 4BR Villa in Ubud | Great Bali Villas"
+    },
+    "/properties/vienna-villas-prime-location-between-seminyak-canggu": {
+      "title": "Stylish Lifestyle Address Villa in Seminyak",
+      "description": "Stylish Lifestyle Address, a private villa in Seminyak, Bali, in the Great Bali Villas collection. Booking and guest care by our local Bali team."
+    },
+    "/properties/canggu-lifestyle-stylish-2br-villa-near-cafes-beaches": {
+      "description": "Cafe Hopping Hideaway, a private villa in Canggu, Bali, in the Great Bali Villas collection. Booking and guest care by our local Bali team."
+    },
+    "/properties/villa-putih-susu-3-br-relaxing-family-getaway-ungasan": {
+      "title": "Sunlit Poolside Escape 3BR Villa in Ungasan"
+    },
+    "/properties/villa-eysteinn-your-exquisite-bali-haven-in-canggu": {
+      "title": "Contemporary Balinese Haven 3BR Villa in Canggu"
+    },
+    "/properties/baile-bali-villa-your-minimalist-home-in-jimbaran": {
+      "title": "Brand New Minimalist 2BR Villa in Jimbaran"
+    },
+    "/properties/villa-rumma-lanna": {
+      "title": "Panoramic Rice Field Sanctuary 2BR Villa in Ubud"
+    },
+    "/properties/secluded-jungle-sanctuary-ubud": {
+      "title": "Secluded Jungle Retreat 1BR Cottage in Ubud"
+    },
+    "/properties/sakha-sari-villa": {
+      "title": "Bohemian Tribal Designer 3BR Villa in Canggu"
+    },
+    "/properties/puri-bagus-legian": {
+      "title": "Elegant Family Sanctuary 3BR Villa in Legian"
+    },
+    "/properties/amalfi-dream-villa": {
+      "title": "Sun-Drenched Architectural Gem 2BR Villa in Jimbaran"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-4-75-4-bedrooms-4-beds-3-5-priv-618478": {
+      "title": "Steps From Sand 4BR Villa in Seminyak | Great Bali Villas"
+    },
+    "/properties/cabin-in-south-kuta-new-1-bedroom-1-bed-1-private-bath-134472": {
+      "description": "Charming Wooden Nook, a 1-bedroom wooden cabin with private bath in South Kuta, Bali, set well away from the island's hustle and bustle."
+    },
+    "/properties/cabin-in-south-kuta-new-1-bedroom-1-bed-1-private-bath-017939": {
+      "description": "Cozy Teakwood Hideaway, a 1-bedroom wooden cabin with private bath in South Kuta, Bali. A quiet wooden retreat away from the busy south."
+    },
+    "/properties/villa-in-kuta-4-75-3-bedrooms-3-beds-3-private-baths-297897": {
+      "title": "Stylish Central Oasis 3BR Villa in Legian"
+    },
+    "/properties/cabin-in-south-kuta-new-1-bedroom-1-bed-1-private-bath-977955": {
+      "description": "Exotic Wooden Escape, a 1-bedroom wooden cabin with private bath near Nusa Dua, Bali, tucked away from the island's hustle and bustle."
+    },
+    "/properties/cottage-in-south-kuta-new-1-bedroom-1-bed-1-private-bath-161585": {
+      "title": "Beautiful Teakwood Corner Room in Nusa Dua",
+      "description": "Beautiful Teakwood Corner, a 1-bedroom wooden cottage with private bath near Nusa Dua, Bali. A serene wooden sanctuary away from the crowds."
+    },
+    "/properties/rental-unit-in-south-kuta-1-bedroom-1-bed-1-private-bath-370588": {
+      "description": "Comfy Minimalist Nook, a 1-bedroom room with private bath in South Kuta, Bali. Spend days at the beaches and evenings watching sunset over the GWK statue."
+    },
+    "/properties/rental-unit-in-south-kuta-1-bedroom-1-bed-1-private-bath-064065": {
+      "description": "Calm Budget Hideaway, a 1-bedroom room with private bath in Ungasan, Bali, close to the beaches and with sunset views towards the GWK statue."
+    },
+    "/properties/rental-unit-in-south-kuta-1-bedroom-1-bed-1-private-bath-308731": {
+      "description": "Clean Coastal Corner, a 1-bedroom room with private bath near Uluwatu, Bali, with world-class beaches nearby and sunsets over the GWK statue."
+    },
+    "/properties/home-in-kuta-new-3-bedrooms-3-beds-3-private-baths-355223": {
+      "title": "Modern Chic Retreat 3BR Villa in Legian | Great Bali Villas"
+    },
+    "/properties/home-in-ubud-2-bedrooms-2-beds-2-private-baths-807980": {
+      "title": "Breathtaking Valley Vista 2BR Villa in Ubud"
+    },
+    "/properties/villa-in-south-kuta-4-91-3-bedrooms-3-beds-4-private-baths-648589": {
+      "title": "Jasmine Garden Paradise 3BR Villa in Bali",
+      "description": "Jasmine Garden Paradise, a brand-new 3-bedroom villa with four private bathrooms in South Kuta, Bali, pairing modern minimalist style with a tropical feel."
+    },
+    "/properties/home-in-kecamatan-kuta-utara-2-bedrooms-2-beds-2-shared-bath-821492": {
+      "title": "Spacious Poolside Retreat 5BR Villa in Canggu"
+    },
+    "/properties/villa-in-kuta-4-bedrooms-4-beds-4-private-baths-062777": {
+      "title": "Luxe Group Getaway 4BR Villa in Seminyak | Great Bali Villas"
+    },
+    "/properties/home-in-south-kuta-new-3-bedrooms-3-beds-3-private-baths-236161": {
+      "title": "Modern Boho Hideaway 3BR Villa in Bali | Great Bali Villas",
+      "description": "Modern Boho Hideaway, a brand-new 3-bedroom private villa in South Kuta, Bali, where modern minimalist design meets a warm tropical feel."
+    },
+    "/properties/home-in-south-kuta-new-3-bedrooms-3-beds-3-private-baths-688678": {
+      "title": "Spacious Coastal Escape 3BR Villa in Uluwatu",
+      "description": "Spacious Coastal Escape, a 3-bedroom villa on Jl. Balangan Putih, Jimbaran, close to some of Bali's best surf breaks around Uluwatu."
+    },
+    "/properties/home-in-south-kuta-new-3-bedrooms-3-beds-3-private-baths-282770": {
+      "title": "Airy Cultural Retreat 3BR Villa in Bali | Great Bali Villas",
+      "description": "Airy Cultural Retreat, a 3-bedroom private villa on Jl. Balangan Putih in Jimbaran, Bali, near the island's premier surf breaks."
+    },
+    "/properties/home-in-kuta-utara-3-bedrooms-3-beds-3-private-baths-765323": {
+      "title": "Chic Ethnic Heart 3BR Villa in Canggu | Great Bali Villas"
+    },
+    "/properties/villa-in-south-kuta-3-bedrooms-3-beds-3-private-baths-240655": {
+      "title": "Beachside Spacious Sanctuary 3BR Villa in Ungasan"
+    },
+    "/properties/villa-in-south-kuta-2-bedrooms-2-beds-2-private-baths-582242": {
+      "title": "Mediterranean Style Retreat 2BR Villa in Jimbaran"
+    },
+    "/properties/home-in-kuta-utara-3-bedrooms-3-beds-3-private-baths-426578": {
+      "title": "Serene Modern Poolside 3BR Villa in Canggu"
+    },
+    "/properties/home-in-south-kuta-3-bedrooms-3-beds-3-5-private-baths-672126": {
+      "title": "Cozy Poolside Deluna 3BR Villa in Bali | Great Bali Villas",
+      "description": "Cozy Poolside Deluna, a 3-bedroom pool villa on Jl. Balangan Putih, Jimbaran, within easy reach of Bali's premier surf breaks."
+    },
+    "/properties/villa-in-south-kuta-4-82-3-bedrooms-3-beds-3-private-baths-156598": {
+      "title": "Hamra Poolside Haven 3BR Villa in Bali | Great Bali Villas",
+      "description": "Hamra Poolside Haven, a 3-bedroom villa with pool in the Jl. Balangan Putih area of Jimbaran, Bali, near the island's best surf spots."
+    },
+    "/properties/home-in-south-kuta-4-bedrooms-4-beds-4-shared-baths-361183": {
+      "title": "Cultural Park Retreat 4BR Villa in Bali | Great Bali Villas"
+    },
+    "/properties/home-in-selemadeg-3-bedrooms-3-beds-3-private-baths-149834": {
+      "title": "Hidden Nature Gem Villa in Tabanan | Great Bali Villas"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-3-bedrooms-3-beds-3-private-bat-379088": {
+      "title": "Charming Family Haven 3BR Villa in Kerobokan"
+    },
+    "/properties/home-in-kecamatan-denpasar-selatan-3-bedrooms-4-beds-3-priva-977353": {
+      "title": "Timeless Luxe Haven 3BR Villa in Sanur | Great Bali Villas",
+      "description": "Timeless Luxe Haven, a 3-bedroom private villa in Sanur, Bali, in the Great Bali Villas collection. Booking and guest care by our local Bali team."
+    },
+    "/properties/home-in-kecamatan-kuta-utara-3-bedrooms-3-beds-3-private-bat-140812": {
+      "title": "Serene Tropical Retreat 3BR Villa in Canggu"
+    },
+    "/properties/home-in-kerambitan-3-bedrooms-3-beds-3-private-baths-849992": {
+      "title": "Secluded Coastal Hideaway 3BR Villa in Tabanan"
+    },
+    "/properties/home-in-south-kuta-3-bedrooms-3-beds-3-private-baths-609764": {
+      "title": "Sunlit Luxe Sanctuary 3BR Villa in Jimbaran"
+    },
+    "/properties/villa-in-kuta-3-bedrooms-3-beds-3-private-baths-398144": {
+      "title": "Spacious Poolside Escape 3BR Villa in Seminyak"
+    },
+    "/properties/villa-in-kuta-3-bedrooms-3-beds-3-private-baths-399585": {
+      "title": "Charming Town Heart 3BR Villa in Legian | Great Bali Villas"
+    },
+    "/properties/home-in-kuta-1-bedroom-1-bed-1-private-bath-430728": {
+      "title": "Intimate Poolside Hideaway 1BR Villa in Seminyak"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-1-bedroom-1-bed-1-private-bath-945573": {
+      "title": "Modern Garden Nook 1BR Villa in Canggu | Great Bali Villas"
+    },
+    "/properties/villa-in-kuta-3-bedrooms-3-beds-3-private-baths-153777": {
+      "title": "Balinese Heritage Charm 3BR Villa in Seminyak"
+    },
+    "/properties/villa-in-south-kuta-1-bedroom-1-bed-1-private-bath-880285": {
+      "title": "Romantic Honeymoon Escape Villa in Canggu"
+    },
+    "/properties/home-in-south-kuta-3-bedrooms-3-beds-3-private-baths-710478": {
+      "title": "Panoramic Plunge Haven 3BR Villa in Bali | Great Bali Villas"
+    },
+    "/properties/villa-in-blahbatuh-4-bedrooms-4-beds-4-private-baths-813542": {
+      "title": "Beachside Poolside Retreat 4BR Villa in Gianyar",
+      "description": "Beachside Poolside Retreat, a 4-bedroom villa in Blahbatuh, Gianyar, a 2-minute walk from Selukat Beach, with private pool, garden, Wi-Fi and parking."
+    },
+    "/properties/home-in-south-kuta-1-bedroom-1-bed-1-private-bath-318834": {
+      "title": "Charming Poolview Nook 1BR Villa in Jimbaran"
+    },
+    "/properties/villa-in-mengwi-5-bedrooms-5-beds-5-private-baths-680003": {
+      "title": "Luxurious Getaway Estate 5BR Villa in Canggu",
+      "description": "Luxurious Getaway Estate, a 5-bedroom villa in Mengwi near Canggu, Bali, with a private pool, a living room and five bathrooms."
+    },
+    "/properties/villa-in-kecamatan-kuta-utara-5-bedrooms-5-beds-5-private-ba-903545": {
+      "title": "Aesthetic Poolside Sanctuary 5BR Villa in Seminyak"
+    },
+    "/properties/home-in-mengwi-6-bedrooms-9-beds-5-private-baths-749773": {
+      "title": "Zen Japanese Estate 6BR Villa in Canggu | Great Bali Villas"
+    },
+    "/properties/villa-in-south-kuta-1-bedroom-1-bed-1-private-bath-513570": {
+      "title": "Romantic Hilltop Paradise 1BR Villa in Bali",
+      "description": "Romantic Hilltop Paradise, a 1-bedroom private pool villa in rural Jimbaran, Bali, close to the Garuda Wisnu Kencana cultural park."
+    },
+    "/properties/villa-in-south-kuta-1-bedroom-1-bed-1-shared-bath-213816": {
+      "title": "Coastal Escape Hideaway Villa in Jimbaran"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-3-bedrooms-5-beds-3-private-bat-188485": {
+      "title": "Comfortable Luxe Quarters Villa in Bali | Great Bali Villas"
+    },
+    "/properties/villa-in-south-kuta-2-bedrooms-2-beds-2-private-baths-573484": {
+      "title": "Beachside Surf Retreat 2BR Villa in Canggu"
+    },
+    "/properties/villa-in-south-kuta-4-75-1-bedroom-1-shared-bath-383128": {
+      "title": "Hidden Clifftop Hideaway 1BR Villa in Uluwatu",
+      "description": "Hidden Clifftop Hideaway, a stylish 1-bedroom villa in a secluded corner of Uluwatu, Bali, made for a quiet and restful retreat."
+    },
+    "/properties/home-in-south-kuta-2-bedrooms-2-beds-2-private-baths-378379": {
+      "title": "Charismatic Coastal Charm 2BR Villa in Nusa Dua"
+    },
+    "/properties/home-in-south-kuta-2-bedrooms-2-beds-2-private-baths-923412": {
+      "title": "Homey Minimalist Nook 2BR Villa in Bali | Great Bali Villas"
+    },
+    "/properties/villa-in-south-kuta-1-bedroom-1-bed-1-shared-bath-123391": {
+      "title": "Tropical Luxe Hideaway 1BR Villa in Jimbaran"
+    },
+    "/properties/home-in-kuta-1-bedroom-1-bed-1-private-bath-293767": {
+      "title": "Exotic Modern Escape 1BR Villa in Jimbaran"
+    },
+    "/properties/villa-in-kecamatan-denpasar-selatan-1-bedroom-1-bed-1-shared-081764": {
+      "title": "Brand New Boho Nook 1BR Villa in Sanur | Great Bali Villas"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-1-bedroom-1-bed-1-shared-bath-043744": {
+      "title": "Industrial Loft Concept 1BR Villa in Seminyak",
+      "description": "Industrial Loft Concept, a 1-bedroom mezzanine-style villa in central Kerobokan, a few minutes from Seminyak, Bali."
+    },
+    "/properties/home-in-south-kuta-4-67-1-bedroom-1-bed-1-private-bath-564843": {
+      "title": "Rustic Modern Hideaway 1BR Villa in Uluwatu",
+      "description": "Rustic Modern Hideaway, a 1-bedroom open-plan villa in Uluwatu, Bali, a 10-minute drive from Balangan Beach."
+    },
+    "/properties/villa-in-south-kuta-4-31-2-bedrooms-2-beds-2-private-baths-593325": {
+      "title": "Easygoing Poolside Nook 2BR Villa in Uluwatu"
+    },
+    "/properties/rental-unit-in-denpasar-selatan-1-bedroom-1-bed-1-shared-bat-492621": {
+      "description": "Calm Central Deluxe, a room at Olivia Sanur Workstay Suites in Sanur, Bali, with air-conditioning, private bathroom, work desk and free WiFi."
+    },
+    "/properties/villa-in-mengwi-3-bedrooms-3-beds-3-private-baths-054734": {
+      "title": "Peaceful Garden Sanctuary 3BR Villa in Canggu"
+    },
+    "/properties/villa-in-mengwi-5-bedrooms-5-beds-5-private-baths-813746": {
+      "title": "Lush Riverside Estate 5BR Villa in Canggu"
+    },
+    "/properties/villa-in-south-kuta-2-bedrooms-2-beds-2-private-baths-019541": {
+      "title": "Elegant Sea-View Haven 2BR Villa in Nusa Dua"
+    },
+    "/properties/villa-in-south-kuta-2-bedrooms-3-beds-2-private-baths-093049": {
+      "title": "Modern Garden-View Retreat 2BR Villa in Nusa Dua"
+    },
+    "/properties/villa-in-kuta-utara-4-bedrooms-4-beds-4-private-baths-578589": {
+      "title": "Tropical Easy-Access Escape 4BR Villa in Bali"
+    },
+    "/properties/home-in-ubud-3-bedrooms-3-beds-3-private-baths-666157": {
+      "title": "Traditional Infinity Sanctuary 3BR Villa in Ubud"
+    },
+    "/properties/home-in-kuta-utara-6-bedrooms-6-beds-6-private-baths-041554": {
+      "title": "Grand Poolside Estate 6BR Villa in Bali | Great Bali Villas"
+    },
+    "/properties/home-in-south-kuta-10-bedrooms-10-beds-10-private-baths-039868": {
+      "title": "Traditional Joglo Retreat 10BR Villa in Jimbaran"
+    },
+    "/properties/home-in-kecamatan-denpasar-selatan-2-bedrooms-3-beds-2-priva-135421": {
+      "title": "Timeless Vintage Charm 2BR Villa in Bali | Great Bali Villas",
+      "description": "Timeless Vintage Charm, a 2-bedroom private villa in Bali in the Great Bali Villas collection. Booking and guest care by our local Bali team."
+    },
+    "/properties/home-in-kecamatan-kuta-utara-3-bedrooms-3-beds-1-private-bat-429001": {
+      "title": "Charming Town Retreat 3BR Villa in Canggu"
+    },
+    "/properties/home-in-sukawati-2-bedrooms-2-beds-2-private-baths-918411": {
+      "title": "Tranquil Village Hideaway 2BR Villa in Ketewel",
+      "description": "Tranquil Village Hideaway, a 2-bedroom villa in Ketewel, Bali, with a private pool, a living room and two bathrooms."
+    },
+    "/properties/home-in-kecamatan-kuta-utara-7-bedrooms-7-beds-7-private-bat-415304": {
+      "title": "Rustic Wooden Estate 6BR Villa in Kerobokan"
+    },
+    "/properties/villa-in-mengwi-7-bedrooms-7-beds-7-private-baths-520602": {
+      "title": "Grand Group Hideaway Villa in Canggu | Great Bali Villas"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-1-bedroom-1-bed-1-private-bath-999799": {
+      "title": "Beach Club Escape 1BR Villa in Bali | Great Bali Villas"
+    },
+    "/properties/villa-in-south-kuta-2-bedrooms-2-beds-2-private-baths-257756": {
+      "title": "Elegant Garden Retreat 2BR Villa in Seminyak"
+    },
+    "/properties/villa-in-kuta-3-bedrooms-3-beds-3-private-baths-831147": {
+      "title": "Spacious Billiard Lounge 2BR Villa in Bali"
+    },
+    "/properties/home-in-south-kuta-2-bedrooms-2-beds-2-private-baths-453025": {
+      "title": "Airy Modern Hideaway 2BR Villa in Canggu | Great Bali Villas"
+    },
+    "/properties/villa-in-kecamatan-kuta-utara-7-bedrooms-9-beds-7-private-ba-878845": {
+      "title": "Grand Social Compound Villa in Canggu | Great Bali Villas"
+    },
+    "/properties/home-in-south-kuta-1-bedroom-1-bed-1-private-bath-686215": {
+      "title": "Quirky Hidden Gem 1BR Villa in Kerobokan | Great Bali Villas"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-4-bedrooms-4-beds-4-private-bat-489045": {
+      "title": "Spacious Family Haven 4BR Villa in Bali | Great Bali Villas"
+    },
+    "/properties/villa-in-blahbatuh-3-bedrooms-3-beds-3-private-baths-079467": {
+      "title": "Selukat Beach Walk 3BR Villa in Gianyar | Great Bali Villas",
+      "description": "Selukat Beach Walk, a 3-bedroom villa in Blahbatuh, Gianyar, just a 2-minute walk from Selukat Beach, with its own pool and garden."
+    },
+    "/properties/home-in-south-kuta-1-bedroom-1-bed-1-private-bath-214198": {
+      "title": "Sleek Modern Comforts 1BR Villa in Bali | Great Bali Villas"
+    },
+    "/properties/villa-in-kabupaten-badung-10-bedrooms-10-beds-10-private-bat-724219": {
+      "title": "Panoramic Ocean Crown 10BR Villa in Jimbaran"
+    },
+    "/properties/villa-in-blahbatuh-2-bedrooms-2-beds-2-private-baths-964971": {
+      "title": "Coastal Selukat Escape 2BR Villa in Gianyar",
+      "description": "Coastal Selukat Escape, a 2-bedroom villa with private pool and garden in Blahbatuh, Gianyar, two minutes on foot from Selukat Beach."
+    },
+    "/properties/home-in-kecamatan-kuta-utara-4-bedrooms-4-beds-4-private-bat-840318": {
+      "title": "Modern Central Haven 4BR Villa in Seminyak"
+    },
+    "/properties/home-in-kuta-1-bedroom-1-bed-1-private-bath-360145": {
+      "title": "Romantic Honeymoon Nest 1BR Villa in Seminyak"
+    },
+    "/properties/villa-in-south-kuta-3-bedrooms-3-beds-3-private-baths-579785": {
+      "title": "Spacious Coastal Retreat 3BR Villa in Nusa Dua"
+    },
+    "/properties/home-in-kecamatan-kuta-utara-3-bedrooms-3-beds-3-private-bat-963185": {
+      "title": "Central Tropical Hideaway 3BR Villa in Canggu"
+    }
+  },
   "redirects": []
 }
