@@ -5,10 +5,5 @@
     "googleAnalyticsId": ""
   },
   "pages": {},
-  "redirects": [
-    {
-      "from": "/mcp-connection-test",
-      "to": "/"
-    }
-  ]
+  "redirects": []
 }
